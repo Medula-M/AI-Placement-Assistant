@@ -1,42 +1,77 @@
-\# AI Placement Assistant
+# AI Placement Assistant
 
+An AI-powered Placement Assistant built using Python, Streamlit, and Ollama-based Large Language Models to help students prepare effectively for technical interviews, coding rounds, aptitude tests, and HR interviews.
 
+## Features
 
-AI-powered Placement Assistant built using Python, Streamlit, and Ollama.
+* 🤖 AI Chatbot for instant doubt solving
+* 📄 Resume Analyzer with ATS improvement suggestions
+* 📚 PDF Question Answering System
+* 🎤 Mock Interview Preparation
+* 🧠 DSA Trainer for coding interview practice
+* 🗣️ HR Interview Trainer
+* 📅 Dynamic Placement Study Planner
+* 💡 Personalized placement preparation assistance
 
+## Tech Stack
 
+* Python
+* Streamlit
+* Ollama
+* Llama 3.2
+* PyPDF
+* Git & GitHub
 
-\## Features
+## Project Structure
 
+AI-Placement-Assistant/
 
+├── app.py
 
-\- AI Chatbot
+├── backend/
 
-\- Resume Analyzer
+├── pages/
 
-\- PDF Question Answering
+├── README.md
 
-\- Mock Interview Preparation
+├── requirements.txt
 
-\- DSA Trainer
+└── .gitignore
 
-\- HR Interview Trainer
+## Installation
 
-\- Dynamic Study Planner
+1. Clone the repository
 
+git clone https://github.com/Medula-M/AI-Placement-Assistant.git
 
+2. Navigate to the project directory
 
-\## Tech Stack
+cd AI-Placement-Assistant
 
+3. Install dependencies
 
+pip install -r requirements.txt
 
-\- Python
+4. Run Ollama and download the model
 
-\- Streamlit
+ollama run llama3.2:3b
 
-\- Ollama
+5. Start the application
 
-\- Llama 3.2
+streamlit run app.py
 
-\- PyPDF
+## Future Enhancements
 
+* Voice-based mock interviews
+* ATS score visualization
+* Company-specific interview preparation
+* Performance analytics dashboard
+* Online deployment and authentication system
+
+## Author
+
+Medula M
+
+B.Tech Information Technology
+
+PSG College of Technology
